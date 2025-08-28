@@ -1,0 +1,15 @@
+<div class="container">
+  <h2>Notificações</h2>
+  <div class="input-area">
+    <input [(ngModel)]="conteudoMensagem" placeholder="Digite sua mensagem aqui...">
+    <button (click)="enviarNotificacao()">Enviar Notificação</button>
+  </div>
+
+  <ul class="notification-list">
+    <li *ngFor="let notificacao of notificacoes; trackBy: trackByFn">
+      <strong>ID:</strong> {{ notificacao.mensagemId }} | 
+      <strong>Mensagem:</strong> {{ notificacao.conteudoMensagem }} | 
+      <strong>Status:</strong> {{ notificacao.status }}
+    </li>
+  </ul>
+</div>
